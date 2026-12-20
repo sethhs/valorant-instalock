@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>Instalock</AssemblyName>
+    <RootNamespace>Instalock</RootNamespace>
+    <Version>1.1.0</Version>
+    <Product>Instalock</Product>
+    <Description>Agent select helper for VALORANT: cursor assist or Riot client API lock.</Description>
+    <Copyright>Copyright (c) 2026 Instalock contributors</Copyright>
+    <RepositoryType>git</RepositoryType>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <ApplicationManifest>source\app.manifest</ApplicationManifest>
+    <ApplicationIcon>source\icon.ico</ApplicationIcon>
+    <ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>
+
+  </PropertyGroup>
+  <ItemGroup>
+    <Page Remove="source\App.xaml" />
+    <ApplicationDefinition Include="source\App.xaml" />
+    <Resource Include="source\icons\*.png" />
+    <Resource Include="source\icon.ico" />
+  </ItemGroup>
+</Project>
